@@ -66,9 +66,9 @@ Add the Docker configuration variables to the **beginning** of the existing `.en
 ```env
 ###> docker ###
 DOCKER_PROJECT_NAME=<project-name>
-DOCKER_ALPINE_VERSION=3.22
-DOCKER_PHP_VERSION=8.3
-DOCKER_BASE_IMAGE=8.0-latest
+DOCKER_ALPINE_VERSION=3.25
+DOCKER_PHP_VERSION=8.4
+DOCKER_BASE_IMAGE=9.0-LATEST
 ###< docker ###
 ```
 
@@ -80,8 +80,8 @@ Keep all existing `.env` entries (`APP_ENV`, `APP_DEBUG`, `PIMCORE_KERNEL_CLASS`
 |---|---|---|
 | `DOCKER_PROJECT_NAME` | Kebab-case project identifier. Used for container names, traefik routing (`<name>.localhost`), network aliases | `cors-prometheus` |
 | `DOCKER_PHP_VERSION` | PHP version for the Docker images | `8.3` or `8.4` |
-| `DOCKER_BASE_IMAGE` | cors/docker base image version tag | `8.0-latest` |
-| `DOCKER_ALPINE_VERSION` | Alpine Linux version for PHP images | `3.22` |
+| `DOCKER_BASE_IMAGE` | pimcore-docker base image tag (9.x line) | `9.0-LATEST` |
+| `DOCKER_ALPINE_VERSION` | Alpine Linux version for PHP images | `3.25` |
 
 ## Step 4: Remove obsolete files
 
